@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="TwinTrack mark">
+<clipPath id="clip0_0_120"><rect x="0.0" y="0.0" width="120.0" height="120.0" rx="26.0"/></clipPath>
+<g transform="translate(0,0)" clip-path="url(#clip0_0_120)">
+<rect width="120.0" height="120.0" rx="26.0" fill="#7A2447"/>
+<rect x="-2.0" y="45.0" width="124.0" height="30.0" fill="#CDB3BC"/>
+<rect x="6.0" y="58.5" width="22.0" height="3.0" rx="1.5" fill="#7A2447"/>
+<rect x="53.0" y="58.5" width="14.0" height="3.0" rx="1.5" fill="#7A2447"/>
+<rect x="92.0" y="58.5" width="22.0" height="3.0" rx="1.5" fill="#7A2447"/>
+<rect x="40.0" y="-2.0" width="6.0" height="124.0" fill="#FFFFFF"/>
+<rect x="74.0" y="-2.0" width="6.0" height="124.0" fill="#FFFFFF"/>
+<rect x="30.0" y="8.0" width="60.0" height="6.0" rx="1.5" fill="#FFFFFF"/>
+<rect x="30.0" y="24.0" width="60.0" height="6.0" rx="1.5" fill="#FFFFFF"/>
+<rect x="30.0" y="84.0" width="60.0" height="6.0" rx="1.5" fill="#FFFFFF"/>
+<rect x="30.0" y="100.0" width="60.0" height="6.0" rx="1.5" fill="#FFFFFF"/>
+</g>
+</svg>
